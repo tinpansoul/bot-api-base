@@ -643,20 +643,8 @@ parameters:
 			path: src/Normalizer/EditMessageMediaNormalizer.php
 
 		-
-			message: '#^Property TgBotApi\\BotApiBase\\Normalizer\\InputFileNormalizer\:\:\$files is never read, only written\.$#'
-			identifier: property.onlyWritten
-			count: 1
-			path: src/Normalizer/InputFileNormalizer.php
-
-		-
 			message: '#^PHPDoc tag @return with type mixed is not subtype of native type array\|ArrayObject\|bool\|float\|int\|string\|null\.$#'
 			identifier: return.phpDocType
-			count: 1
-			path: src/Normalizer/InputMediaNormalizer.php
-
-		-
-			message: '#^Property TgBotApi\\BotApiBase\\Normalizer\\InputMediaNormalizer\:\:\$files is never read, only written\.$#'
-			identifier: property.onlyWritten
 			count: 1
 			path: src/Normalizer/InputMediaNormalizer.php
 
