@@ -23,6 +23,23 @@ Updates should follow the [Keep a CHANGELOG](http://keepachangelog.com/) princip
 - Nothing
 --->
 
+## 3.5.0 - 2026-12-11
+
+### Removed
+- Support for PHP 8.2 and 8.3: the package now requires PHP 8.4.
+
+### Changed
+- CI runs on PHP 8.4, on 8.4 with the lowest allowed dependencies, and on 8.5.
+- Dev: `phpro/grumphp` ^2.27.2; the commit message check accepts merge commits.
+
+
+## 3.4.2 - 2026-12-07
+
+### Changed
+- Raised dependency floors: `phpstan/phpdoc-parser ^2.6.1`, `phpdocumentor/type-resolver ^1.7 || ^2.1`,
+  Symfony 7 at `^7.4.24`/`^7.4.25`, and the PSR HTTP packages at their latest minors.
+
+
 ## 3.4.1 - 2026-09-08
 
 ### Fixed
