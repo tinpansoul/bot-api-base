@@ -4,7 +4,7 @@
 [![Latest Version][ico-version]][link-releases]
 [![Software License][ico-license]](LICENSE.md)
 [![build][ico-ci]][link-ci]
-[![PHP Version >= 8.2][ico-php-v]][link-php-8-2]
+[![PHP Version >= 8.4][ico-php-v]][link-php-8-4]
 
 > **This is a fork of [tg-bot-api/bot-api-base][link-upstream].**
 > It keeps the original package name so it can be used as a drop-in replacement,
@@ -164,7 +164,7 @@ If you discover any security related issues, please email wformps@gmail.com inst
 
 The MIT License (MIT). Please see [License File](LICENSE.md) for more information.
 
-[ico-php-v]: https://img.shields.io/badge/php-%3E%3D%208.2-8892BF.svg?style=flat-square
+[ico-php-v]: https://img.shields.io/badge/php-%3E%3D%208.4-8892BF.svg?style=flat-square
 [ico-bot-api]: https://img.shields.io/badge/Bot%20API-5.0-blue.svg?style=flat-square
 [ico-version]: https://img.shields.io/github/v/tag/tinpansoul/bot-api-base.svg?style=flat-square
 [ico-license]: https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat-square
@@ -174,7 +174,7 @@ The MIT License (MIT). Please see [License File](LICENSE.md) for more informatio
 [link-author-1]: https://github.com/greenplugin
 [link-author-2]: https://github.com/Big-Shark
 [link-contributors]: ../../contributors
-[link-php-8-2]: https://www.php.net/releases/8_2_0.php
+[link-php-8-4]: https://www.php.net/releases/8_4_0.php
 [link-releases]: https://github.com/tinpansoul/bot-api-base/releases
 [link-upstream]: https://github.com/tg-bot-api/bot-api-base
 [link-ci]: https://github.com/tinpansoul/bot-api-base/actions
