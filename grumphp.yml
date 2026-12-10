@@ -70,7 +70,7 @@ grumphp:
             multiline: false
             matchers:
                 'Subject must follow Conventional Commits, e.g. "fix(client): encode arrays as JSON"':
-                    '/^(?:(?:fixup|squash)! )?(build|chore|ci|docs|feat|fix|perf|refactor|revert|style|test)(\([a-z0-9._\/-]+\))?!?: .+/'
+                    '/^(?:Merge (?:branch|tag|remote-tracking branch) .+|(?:(?:fixup|squash)! )?(build|chore|ci|docs|feat|fix|perf|refactor|revert|style|test)(\([a-z0-9._\/-]+\))?!?: .+)/'
         git_blacklist:
             keywords:
             - "die()"
