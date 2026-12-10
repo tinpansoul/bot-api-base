@@ -37,7 +37,7 @@
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.95.33",
-        "phpro/grumphp": "^1.16.0",
+        "phpro/grumphp": "^2.27.2",
         "phpstan/phpstan": "^2.4.0",
         "phpunit/phpunit": "^11.5.58",
         "povils/phpmnd": "^3.6.2",
